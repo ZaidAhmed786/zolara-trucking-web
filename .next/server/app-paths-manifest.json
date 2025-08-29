@@ -1,0 +1,8 @@
+{
+  "/page": "app/page.js",
+  "/privacy/page": "app/privacy/page.js",
+  "/contact/page": "app/contact/page.js",
+  "/favicon.ico/route": "app/favicon.ico/route.js",
+  "/about/page": "app/about/page.js",
+  "/blog-grid/page": "app/blog-grid/page.js"
+}

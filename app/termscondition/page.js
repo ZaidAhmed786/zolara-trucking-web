@@ -18,31 +18,31 @@ export default function Contact() {
               These Customer Terms and Conditions (the “Agreement”) constitute a
               legally binding contract between the company accepting this
               Agreement as further described below (the “Customer” or “you”) and
-              Lotus Logistics LLC . (“Lotus Logistics LLC ” “Lotus Logistics
+              Zolara Logistics LLC . (“Zolara Logistics LLC ” “Lotus Logistics
               LLC” or “we” or “our”).
             </p>
             <p className="py-3">
-              Lotus Logistics LLC offers access to an online shipper platform
-              via a website located at app.Lotus Logistics LLC and any
-              associated mobile application (the “Lotus Logistics LLC
-              Platform”). The Lotus Logistics LLC Platform allows shippers
+              Zolara Logistics LLC offers access to an online shipper platform
+              via a website located at app.Zolara Logistics LLC and any
+              associated mobile application (the “Zolara Logistics LLC
+              Platform”). The Zolara Logistics LLC Platform allows shippers
               and/or consignees of cargo to connect with motor carriers for the
-              transportation of such cargo. Lotus Logistics LLC also provides
+              transportation of such cargo. Zolara Logistics LLC also provides
               transportation intermediary services as a property broker under
-              Docket Number MC33945, whereby Lotus Logistics LLC arranges for
-              the transportation of cargo for shippers. Lotus Logistics LLC does
+              Docket Number MC33945, whereby Zolara Logistics LLC arranges for
+              the transportation of cargo for shippers. Zolara Logistics LLC does
               not provide the actual transportation of cargo, which is instead
               provided by third-party motor carriers (each, a “Carrier” and
-              collectively, “Carriers”). The “Services” are Lotus Logistics LLC
+              collectively, “Carriers”). The “Services” are Zolara Logistics LLC
               property brokerage and logistics services plus any other services,
-              software, or platform offered by Lotus Logistics LLC related
-              thereto, including the Lotus Logistics LLC Platform.
+              software, or platform offered by Zolara Logistics LLC related
+              thereto, including the Zolara Logistics LLC Platform.
             </p>
 
             <p className="py-3">
               This Agreement sets forth the terms and conditions governing any
-              of the Services provided by Lotus Logistics LLC to Customer. By
-              accessing or using the Lotus Logistics LLC Platform or Services,
+              of the Services provided by Zolara Logistics LLC to Customer. By
+              accessing or using the Zolara Logistics LLC Platform or Services,
               you are (i) accepting this Agreement on behalf of yourself and the
               Customer company, entity, or organization you represent and (ii)
               representing and warranting that you have the right, authority,
@@ -51,17 +51,17 @@ export default function Contact() {
             </p>
 
             <p className="py-3">
-              Customer may not access or use the Lotus Logistics LLC Platform or
+              Customer may not access or use the Zolara Logistics LLC Platform or
               Services if Customer does not agree with all provisions in this
               Agreement. This Agreement is subject to occasional revision by
-              Lotus Logistics LLC . If an update will materially affect your use
-              of the Services or legal rights, Lotus Logistics LLC will notify
+              Zolara Logistics LLC . If an update will materially affect your use
+              of the Services or legal rights, Zolara Logistics LLC will notify
               you prior to the update’s effective date (except for changes due
               to legal or regulatory reasons, which may be effective
               immediately). Otherwise, updates will be effective as of the date
               posted on the website containing this Agreement. By continuing to
               use the Services after the changes become effective, you agree to
-              be bound by the modified Terms. If Lotus Logistics LLC and
+              be bound by the modified Terms. If Zolara Logistics LLC and
               Customer have fully executed a separate written, valid contract
               that governs all or part of the Services, this Agreement shall
               still govern to the extent it does not conflict with the terms of
@@ -71,17 +71,17 @@ export default function Contact() {
             <p className="mt-5">
               1.<strong>Description of Services.</strong>
               <em>
-                Lotus Logistics LLC will provide Customer access to the Lotus
+                Zolara Logistics LLC will provide Customer access to the Lotus
                 Logistics LLC Platform via an account, which may be accessed by
                 one or more Customer users authorized to use the account.
-                Customer, through a Customer user or Lotus Logistics LLC account
-                representative, may submit a request for Lotus Logistics LLC to
+                Customer, through a Customer user or Zolara Logistics LLC account
+                representative, may submit a request for Zolara Logistics LLC to
                 arrange for the transportation of a shipment via a Carrier.
                 Customer may cancel a shipment request at any time prior to
-                acceptance by Lotus Logistics LLC . Lotus Logistics LLC may
+                acceptance by Zolara Logistics LLC . Zolara Logistics LLC may
                 reject or decline a shipment request for any reason in its sole
                 discretion. Customer represents and warrants that all shipment
-                information it submits to the Lotus Logistics LLC Platform will
+                information it submits to the Zolara Logistics LLC Platform will
                 be truthful, complete, and accurate. Customer agrees that Lotus
                 Logistics LLC has sole discretion to select the Carriers who
                 perform transportation services, and the Carrier shall select
@@ -104,26 +104,26 @@ export default function Contact() {
             <p className="mt-5">
               <strong>(a) General. </strong>
               <em>
-                In consideration of Lotus Logistics LLC provision of the
-                Services, Customer shall pay to Lotus Logistics LLC all
+                In consideration of Zolara Logistics LLC provision of the
+                Services, Customer shall pay to Zolara Logistics LLC all
                 applicable charges (collectively, the “Fees”) without offset on
-                the terms set forth below and in the Lotus Logistics LLC
-                Platform. Customer will pay to Lotus Logistics LLC the amount of
+                the terms set forth below and in the Zolara Logistics LLC
+                Platform. Customer will pay to Zolara Logistics LLC the amount of
                 any shipment booked, tendered, or otherwise purchased by
                 Customer on the Platform or through any other means (e.g., by
-                working directly with a representative of Lotus Logistics LLC to
+                working directly with a representative of Zolara Logistics LLC to
                 book shipments) and any other amounts otherwise agreed between
                 the parties. In addition, Customer agrees to pay Lotus Logistics
                 LLC the minimum accessorial rates set forth on Schedule A,
                 attached to this Agreement, when any accessorial event occurs on
-                Customer shipments. Lotus Logistics LLC may, in its sole
+                Customer shipments. Zolara Logistics LLC may, in its sole
                 discretion, charge Customer more than the stated accessorial
                 rate in such circumstances where charges from the Carrier exceed
                 the minimum rates. Any initial price quote offered by Lotus
-                Logistics LLC through the Lotus Logistics LLC Platform or
-                otherwise communicated to Customer by Lotus Logistics LLC is
+                Logistics LLC through the Zolara Logistics LLC Platform or
+                otherwise communicated to Customer by Zolara Logistics LLC is
                 based on the shipment information provided by Customer. If such
-                shipment information is changed, Lotus Logistics LLC reserves
+                shipment information is changed, Zolara Logistics LLC reserves
                 the right to change the price to reflect the actual shipment
                 characteristics, and Customer agrees to any such changes.
               </em>
@@ -132,11 +132,11 @@ export default function Contact() {
             <p className="mt-5">
               <strong>(b) Invoices. </strong>
               <em>
-                Customer will accept Lotus Logistics LLC invoices via email or
-                other electronic means; and upon request, Lotus Logistics LLC
+                Customer will accept Zolara Logistics LLC invoices via email or
+                other electronic means; and upon request, Zolara Logistics LLC
                 may mail Customer invoices via US mail. Customer will accept
                 electronic versions of proofs of delivery and other shipping
-                documents. Customer will pay Lotus Logistics LLC all Fees
+                documents. Customer will pay Zolara Logistics LLC all Fees
                 without offset within 30 days of the invoice date.
               </em>
             </p>
@@ -144,20 +144,20 @@ export default function Contact() {
             <p className="mt-5">
               <strong>(c) Credit Card Payments; ACH. </strong>
               <em>
-                If Customer provides Lotus Logistics LLC with credit card or
+                If Customer provides Zolara Logistics LLC with credit card or
                 bank account information for payment, Customer authorizes Lotus
                 Logistics LLC to charge the credit card or bank account for the
-                Fees. Lotus Logistics LLC uses a third party payment processor
+                Fees. Zolara Logistics LLC uses a third party payment processor
                 for payment by credit card and Customer’s use of the payment
                 processing service will be subject to the payment processor’s
                 terms and conditions and privacy policy. All information you
-                provide to Lotus Logistics LLC’s third-party payment processor
-                or to Lotus Logistics LLC must be accurate, current and
-                complete. You agree to immediately notify Lotus Logistics LLC of
+                provide to Zolara Logistics LLC’s third-party payment processor
+                or to Zolara Logistics LLC must be accurate, current and
+                complete. You agree to immediately notify Zolara Logistics LLC of
                 any change in your billing address or the credit card or bank
                 account used for payment. If you have provided credit card
-                information in the Lotus Logistics LLC Platform to book
-                shipments via Lotus Logistics LLC’s self-managed shipper tool,
+                information in the Zolara Logistics LLC Platform to book
+                shipments via Zolara Logistics LLC’s self-managed shipper tool,
                 then you are electing to pay by credit card only; and an invoice
                 will be sent 3 business days after delivery of a shipment, and
                 Fees will be charged to Customer’s credit card within 1 business
@@ -167,7 +167,7 @@ export default function Contact() {
                 will be charged same-day for linehaul fees; accessorials will be
                 charged upon load delivery. Customer may elect an autopay
                 arrangement either by credit card or ACH, and in such case,
-                Lotus Logistics LLC will invoice and charge the credit card
+                Zolara Logistics LLC will invoice and charge the credit card
                 and/or bank account per the terms of the autopay arrangement.
               </em>
             </p>
@@ -176,30 +176,30 @@ export default function Contact() {
               <strong>(d) Disputes.</strong>
               <em>
                 Customer shall also be liable for any expenses, including
-                attorney’s fees, Lotus Logistics LLC incurs in collecting its
+                attorney’s fees, Zolara Logistics LLC incurs in collecting its
                 rates and charges. Any amount that is not paid when due will
                 accrue interest at twelve percent (12%) per annum or the maximum
                 rate permitted by applicable law, whichever is less, from the
                 due date until paid. To dispute an invoice amount, Customer must
-                provide written notice to Lotus Logistics LLC by sending an
-                email to ar@Lotus Logistics LLC within 3 business days of
+                provide written notice to Zolara Logistics LLC by sending an
+                email to ar@Zolara Logistics LLC within 3 business days of
                 invoice receipt. Such notice must include the invoice number,
                 amount being disputed, and the basis for such dispute. If
-                Customer fails to notify Lotus Logistics LLC of any invoice
+                Customer fails to notify Zolara Logistics LLC of any invoice
                 dispute within such time period, Customer waives its right to
                 dispute the invoice and must pay the full amount. In any event,
                 Customer must still pay the undisputed portion of each invoice
                 in accordance with the terms set forth herein. Lotus Logistics
                 LLC shall have a general and continuing lien on any and all
                 property and documents relating thereto of Customer coming into
-                Lotus Logistics LLC , or its Carrier’s, actual or constructive
+                Zolara Logistics LLC , or its Carrier’s, actual or constructive
                 possession, custody or control or en route, which lien shall
                 survive delivery, for all charges (including but not limited to
                 storage charges incurred in order to preserve the property until
-                sale), expenses or advances owed to Lotus Logistics LLC with
+                sale), expenses or advances owed to Zolara Logistics LLC with
                 regard to the shipment against which the lien is asserted or on
                 any other shipment(s) for Customer. To protect its lien rights,
-                Lotus Logistics LLC reserves the right to require advance
+                Zolara Logistics LLC reserves the right to require advance
                 payment of all due charges prior to shipment or release of
                 Customer’s goods.
               </em>
@@ -208,26 +208,26 @@ export default function Contact() {
             <p className="mt-5">
               <strong>(e). Credit Checks; Reporting. </strong>
               <em>
-                . Customer consents to Lotus Logistics LLC performing credit and
+                . Customer consents to Zolara Logistics LLC performing credit and
                 background searches on Customer’s business as Lotus Logistics
                 LLC deems necessary. Payment terms and credit limits are subject
-                to the sole and absolute discretion of Lotus Logistics LLC and
+                to the sole and absolute discretion of Zolara Logistics LLC and
                 may be increased, decreased, or wholly revoked at any time.
               </em>
             </p>
             <p className="py-3">
-              Lotus Logistics LLC may submit Customer’s contact information and
+              Zolara Logistics LLC may submit Customer’s contact information and
               billing information related to the timeliness of Customer’s
               payments to credit rating, credit reporting, or similar agencies.
-              Notwithstanding the foregoing, Lotus Logistics LLC does not sell
+              Notwithstanding the foregoing, Zolara Logistics LLC does not sell
               any Customer data to third parties and does not share any Customer
               data in any manner that is not otherwise permitted for the
-              business reasons provided herein and in Lotus Logistics LLC’s
+              business reasons provided herein and in Zolara Logistics LLC’s
               Privacy Policy.
             </p>
             <p className="py-3">
-              In no event will Lotus Logistics LLC have any responsibility for,
-              and Customer will defend, indemnify, and hold Lotus Logistics LLC
+              In no event will Zolara Logistics LLC have any responsibility for,
+              and Customer will defend, indemnify, and hold Zolara Logistics LLC
               harmless from, and will pay and reimburse, any charges imposed by
               third parties with respect to use of equipment in which cargo
               tendered by, to or on behalf of Customer is or has been laden, or
@@ -241,9 +241,9 @@ export default function Contact() {
               3.<strong>Term and Termination.</strong>
               <em>
                 The term of this Agreement shall commence when Customer first
-                accesses or uses the Lotus Logistics LLC Platform or Services
+                accesses or uses the Zolara Logistics LLC Platform or Services
                 and shall continue for so long as such access or use by Customer
-                continues. Lotus Logistics LLC may at any time terminate this
+                continues. Zolara Logistics LLC may at any time terminate this
                 Agreement in its sole discretion with or without cause. Upon
                 termination of this Agreement, your account and right to access
                 and use the Services will terminate immediately.
@@ -253,18 +253,18 @@ export default function Contact() {
             <p className="mt-5">
               4.<strong>Carriers and Intermediaries. </strong>
               <em>
-                Lotus Logistics LLC will evaluate and select Carriers to provide
+                Zolara Logistics LLC will evaluate and select Carriers to provide
                 the transportation services in accordance with reasonable
-                industry practices. From time to time, Lotus Logistics LLC may
+                industry practices. From time to time, Zolara Logistics LLC may
                 also tender loads to other intermediaries to arrange for
                 transportation of Customer’s shipment. In such case, the other
                 intermediary will be responsible for the selection and
                 engagement of Carrier (in which case any obligations assumed by
-                Lotus Logistics LLC to Customer in this Agreement with respect
+                Zolara Logistics LLC to Customer in this Agreement with respect
                 to selection or engagement of Carriers will be deemed to have
                 been complied with if the underlying intermediary engaged by
-                Lotus Logistics LLC agrees to impose on the Carrier provisions
-                materially similar to those assumed by Lotus Logistics LLC
+                Zolara Logistics LLC agrees to impose on the Carrier provisions
+                materially similar to those assumed by Zolara Logistics LLC
                 herein). Each Carrier shall be solely responsible for (i)
                 controlling the method, manner, and means of accomplishing
                 Carrier’s services; (ii) the acts and omissions of each of its
@@ -278,20 +278,20 @@ export default function Contact() {
                 circular(s) and accessorial service charges.
               </em>
               <em>
-                Lotus Logistics LLC IS NOT A MOTOR CARRIER OR FORWARDER. NO ORAL
+                Zolara Logistics LLC IS NOT A MOTOR CARRIER OR FORWARDER. NO ORAL
                 REMARKS, WRITINGS, SHIPPING PAPERS, OR OTHER DOCUMENTS SHALL BE
-                CONSTRUED TO IMPLY THAT Lotus Logistics LLC IS, OR IS HOLDING
-                ITSELF OUT AS, A MOTOR CARRIER OR FORWARDER. Lotus Logistics LLC
+                CONSTRUED TO IMPLY THAT Zolara Logistics LLC IS, OR IS HOLDING
+                ITSELF OUT AS, A MOTOR CARRIER OR FORWARDER. Zolara Logistics LLC
                 HAS NO LIABILITY FOR ANY MOTOR CARRIER’S OR MOTOR CARRIER’S
                 DRIVERS’ TRANSPORTATION SERVICES PROVIDED TO ANY CUSTOMER OR ANY
-                OTHER PARTY USING THE Lotus Logistics LLC PLATFORM OR SERVICES.
+                OTHER PARTY USING THE Zolara Logistics LLC PLATFORM OR SERVICES.
               </em>
               <em>
-                Customer agrees that the amount Lotus Logistics LLC pays to any
+                Customer agrees that the amount Zolara Logistics LLC pays to any
                 Carrier or intermediary is proprietary business information of
-                Lotus Logistics LLC that will not be provided to Customer.
+                Zolara Logistics LLC that will not be provided to Customer.
                 Customer expressly waives any rights it may have under 49 CFR
-                371.3 to require such information from Lotus Logistics LLC .
+                371.3 to require such information from Zolara Logistics LLC .
               </em>
             </p>
 
@@ -305,14 +305,14 @@ export default function Contact() {
                 valid operating authority from the FMCSA as a property broker or
                 forwarder, as applicable; (b) will at all times maintain the
                 surety bond or trust fund required by the FMCSA to perform its
-                services; (c) will immediately notify Lotus Logistics LLC in
+                services; (c) will immediately notify Zolara Logistics LLC in
                 writing if its operating authority is suspended or revoked, or
                 if its surety bond / trust fund expires or is otherwise
                 impaired; (d) will at all times operate in compliance with all
                 applicable laws, regulations, and rules; and (e) has the legal
                 authority to ship the cargo that it tenders and to contract with
-                Lotus Logistics LLC for services relating to the cargo. Customer
-                shall be responsible for payment to Lotus Logistics LLC as set
+                Zolara Logistics LLC for services relating to the cargo. Customer
+                shall be responsible for payment to Zolara Logistics LLC as set
                 forth in this Agreement, regardless of whether Customer has
                 received payment from its customer.
               </em>
@@ -335,30 +335,30 @@ export default function Contact() {
                 tendered as “shipper load and count” are stowed, packed,
                 labeled, loaded, blocked, braced, and sealed in accordance with
                 applicable laws, regulations, and industry standards. Customer
-                agrees that in no event will Lotus Logistics LLC be responsible
+                agrees that in no event will Zolara Logistics LLC be responsible
                 for securing for transportation. Customer shall not in any way
-                designate Lotus Logistics LLC as the “carrier” on any receipt,
+                designate Zolara Logistics LLC as the “carrier” on any receipt,
                 bill of lading (“BOL”), manifest, or other shipping document.
                 Such insertion shall be deemed to be for Customer’s convenience
-                and shall not alter Lotus Logistics LLC status as a property
+                and shall not alter Zolara Logistics LLC status as a property
                 broker.
               </em>
               <em>
                 Customer is solely responsible for verifying and ensuring that
                 the Carrier which picks up Customer’s is the Carrier that was
-                selected and assigned by Lotus Logistics LLC as described in the
+                selected and assigned by Zolara Logistics LLC as described in the
                 bill of lading, rate confirmation, or quotation. Customer shall
-                indemnify and hold Lotus Logistics LLC and Carrier harmless from
+                indemnify and hold Zolara Logistics LLC and Carrier harmless from
                 any theft, loss, or liability arising from Customer tendering
                 its to any motor carrier other than the Carrier designated by
-                Lotus Logistics LLC .
+                Zolara Logistics LLC .
               </em>
             </p>
 
             <p className="mt-5">
-              7.<strong>Lotus Logistics LLC Insurance. </strong>
+              7.<strong>Zolara Logistics LLC Insurance. </strong>
               <em>
-                Lotus Logistics LLC will procure and maintain the following
+                Zolara Logistics LLC will procure and maintain the following
                 types and amounts of insurance: (a) Commercial General Liability
                 Insurance with a combined single limit of $1,000,000 per
                 occurrence; (b) Worker’s Compensation Insurance in accordance
@@ -367,13 +367,13 @@ export default function Contact() {
                 disease, and employee.
               </em>
               <em>
-                Lotus Logistics LLC has no obligation to arrange for insurance
+                Zolara Logistics LLC has no obligation to arrange for insurance
                 on Customer’s behalf unless (i) Customer requests Excess
                 Insurance in its shipment quote request, (ii) Lotus Logistics
                 LLC accepts such request and provides a quote for Excess
                 Insurance in writing, and (iii) Customer pays the insurance
-                premium and other charges quoted by Lotus Logistics LLC . Any
-                insurance arranged by Lotus Logistics LLC on Customer’s behalf
+                premium and other charges quoted by Zolara Logistics LLC . Any
+                insurance arranged by Zolara Logistics LLC on Customer’s behalf
                 is Excess Insurance only. “Excess Insurance” means insurance
                 that only covers the portion of a cargo loss/damage claim that
                 exceeds $100,000 per trailer, up to the applicable insurance
@@ -387,7 +387,7 @@ export default function Contact() {
                 packaging, or an act or omission of the shipper. Other
                 exclusions also apply. A full copy of the policy will be
                 provided upon request. Requests must be sent to legal@Lotus
-                Logistics LLC. Lotus Logistics LLC is not an insurance company
+                Logistics LLC. Zolara Logistics LLC is not an insurance company
                 and does not act as Customer’s insurance broker or agent.
                 Customer is responsible for all insurance premiums and for Lotus
                 Logistics LLC charges to arrange for insurance. Lotus Logistics
@@ -399,7 +399,7 @@ export default function Contact() {
             <p className="mt-5">
               8.<strong>Claims. </strong>
               <em>
-                Customer agrees that Lotus Logistics LLC shall have no liability
+                Customer agrees that Zolara Logistics LLC shall have no liability
                 whatsoever, including in contract, in tort (including negligence
                 or strict liability) or otherwise, for cargo loss, damage,
                 theft, destruction, or delay. At the Customer’s request, Lotus
@@ -440,7 +440,7 @@ export default function Contact() {
                 intended purpose, nor otherwise be grounds for rejection of a
                 shipment or filing of a claim for cargo loss and damage without
                 proof of actual loss or damage. Customer acknowledges and agrees
-                that Lotus Logistics LLC and Carriers will bear no liability for
+                that Zolara Logistics LLC and Carriers will bear no liability for
                 delay in delivery of cargo.
               </em>
             </p>
@@ -453,7 +453,7 @@ export default function Contact() {
 
             <ul>
               <li>
-                <strong>By email</strong>sales@lotuslogistics.info
+                <strong>By email</strong>sales@zolaratechnology.com
               </li>
               <li>By mail: 94 Spruce St, Port Reading, NJ 07064-1123</li>
             </ul>

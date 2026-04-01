@@ -26,7 +26,7 @@ export default function Header1({
                     {/* <img className="img-fluid  d-lg-block d-none " width="60%" src="assets/img/Untitled design (7).png" alt="logo"  />
                                         <img className="img-fluid d-lg-none d-block"  src="assets/img/Untitled design (7).png" alt="logo"  /> */}
                     <h4 className=" text-decoration-none  ">
-                      Lotus Logistics LLC
+                      Zolara Logistics LLC
                     </h4>
                   </Link>
                   <div className="d-flex align-items-center gap-xxl-5 gap-5">

@@ -34,7 +34,7 @@ export default function Contact() {
                                         Email
                                     </h5>
                                     <span className="msub d-block mb-2">
-                                        Email : sales@lotuslogistics.info
+                                        Email : sales@zolaratechnology.com
                                     </span>
                                    
                                 </div>

@@ -36,7 +36,7 @@ export default function Product1() {
                     data-aos="fade-up"
                     data-aos-duration={1900}
                   >
-                    At Lotus Logistics LLC , we bring years of experience and
+                    At Zolara Logistics LLC , we bring years of experience and
                     expertise to the logistics industry, enabling us to navigate
                     its complexities and provide streamlined solutions for all
                     your freight needs. Leveraging cutting-edge technology, our

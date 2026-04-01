@@ -43,7 +43,7 @@ export default function Testimonial1() {
                           <i className="fas fa-quote-right theme-clr" />
                         </div>
                         <p className="white-clr mb-xxl-7 mb-xl-6 mb-lg-5 mb-4">
-                          Lotus Logistics LLC Services has consistently proven
+                          Zolara Logistics LLC Services has consistently proven
                           to be a reliable partner for all our transportation
                           needs. Their commitment to punctuality and attention
                           to detail ensure that every shipment is delivered

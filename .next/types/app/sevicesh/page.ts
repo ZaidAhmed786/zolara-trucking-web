@@ -1,4 +1,4 @@
-// File: D:\rafay kz\zolara-trucking-web\app\sevicesh\page.js
+// File: D:\teams\zolara-trucking-web\app\sevicesh\page.js
 import * as entry from '../../../../app/sevicesh/page.js'
 import type { ResolvingMetadata, ResolvingViewport } from 'next/dist/lib/metadata/types/metadata-interface.js'
 

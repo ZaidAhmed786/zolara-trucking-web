@@ -1,8 +1,8 @@
-// File: D:\rafay kz\zolara-trucking-web\app\contact\page.js
-import * as entry from '../../../../app/contact/page.js'
+// File: D:\teams\zolara-trucking-web\app\faq\page.js
+import * as entry from '../../../../app/faq/page.js'
 import type { ResolvingMetadata, ResolvingViewport } from 'next/dist/lib/metadata/types/metadata-interface.js'
 
-type TEntry = typeof import('../../../../app/contact/page.js')
+type TEntry = typeof import('../../../../app/faq/page.js')
 
 // Check that the entry is a valid entry
 checkFields<Diff<{

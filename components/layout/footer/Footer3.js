@@ -56,7 +56,7 @@ export default function Footer3() {
                     data-aos="zoom-in"
                     data-aos-duration={1600}
                   >
-                    At Lotus Logistics LLC we specialize in delivering tailored
+                    At Zolara Logistics LLC we specialize in delivering tailored
                     freight solutions for businesses and supply chain companies.
                   </p>
                   <ul className="common-social d-flex align-items-center gap-2">
@@ -358,8 +358,8 @@ export default function Footer3() {
                     data-aos-duration={1600}
                   >
                     <strong>Write us at:</strong>{" "}
-                    <a href="mailto:sales@lotuslogistics.info">
-                      sales@lotuslogistics.info
+                    <a href="mailto:sales@zolaratechnology.com">
+                      sales@zolaratechnology.com
                     </a>
                   </p>
                   <img
@@ -378,7 +378,7 @@ export default function Footer3() {
                 © All Copyright {new Date().getFullYear()} by{" "}
                 <Link href="/" className="theme-clr">
                   {" "}
-                  Lotus Logistics LLC{" "}
+                  Zolara Logistics LLC{" "}
                 </Link>
               </p>
               <p className="gap-4 d-flex">

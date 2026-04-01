@@ -1,4 +1,4 @@
-// File: D:\rafay kz\zolara-trucking-web\app\blog-grid\page.js
+// File: D:\teams\zolara-trucking-web\app\blog-grid\page.js
 import * as entry from '../../../../app/blog-grid/page.js'
 import type { ResolvingMetadata, ResolvingViewport } from 'next/dist/lib/metadata/types/metadata-interface.js'
 
